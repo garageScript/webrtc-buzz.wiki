@@ -7,6 +7,7 @@
 sudo apt-get install --assume-yes coturn
 sudo turnserver \
     -n \
+    -o \
     --verbose \
     --lt-cred-mech \
     --user c0d3_student:c0d3s_really_hard \
